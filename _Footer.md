@@ -1,0 +1,1 @@
+Copyright © 2025-2026 AMT Studio™. All Rights Reserved.
